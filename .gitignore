@@ -1,0 +1,11 @@
+﻿# Eclipse / Momentics IDE workspace metadata
+.metadata/
+.settings/
+*.launch
+
+# QNX build artifacts & compiled binaries
+build/
+*.o
+*.d
+*.so
+*.a
